@@ -21,14 +21,17 @@ Java · Spring Boot 기반 실서비스를 개발하고 운영해온 백엔드 �
 
 ## 🛠 Tech Stack
 
-- **Backend:** Java 8 / 17, Spring Boot 2.7 / 4, Spring Security, JWT, REST API
-- **Data Access:** Spring Data JPA, Hibernate, QueryDSL, MyBatis
-- **Database / Cache:** MySQL 8.4 (AWS RDS), Redis, Ehcache
-- **Messaging:** Apache Kafka
-- **Infrastructure:** AWS EC2 / RDS / S3, Linux, Docker, Docker Compose, Nginx
-- **CI/CD / Monitoring:** GitHub Actions, Maven, Gradle, Spring Boot Actuator, Prometheus / Grafana / Alertmanager
+- **Backend:** Java 8 / 17, Spring Boot 2.7 / 4, Spring Framework, Spring Security, JWT, REST API
+- **Data Access:** Spring Data JPA, Hibernate, QueryDSL, MyBatis, Native Query
+- **Database:** MySQL 8.4 (AWS RDS), SQLite / SI: Oracle, PostgreSQL
+- **Cache / Messaging:** Redis, Ehcache, Apache Kafka
+- **Frontend:** JSP, React
+- **Infrastructure:** AWS EC2 / RDS / S3, GCP, Linux, Docker, Docker Compose, Nginx, Caddy, Tomcat
+- **CI/CD:** GitHub Actions, Maven, Gradle
+- **Monitoring:** Spring Boot Actuator, Prometheus, Grafana, Alertmanager (로컬 구성), UptimeRobot
 - **Testing:** JUnit 5, Mockito, Spring Boot Test, k6
-- **Others:** JSP, React, Firebase Cloud Messaging, Google Gemini API
+- **External API:** Firebase Cloud Messaging, Google Gemini API, RestTemplate
+- **Tools / AI:** GitHub, Bitbucket, IntelliJ IDEA, VS Code, Postman, Slack, Claude Code
 
 ## 💼 Experience
 
