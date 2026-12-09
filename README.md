@@ -21,7 +21,7 @@ Java · Spring Boot 기반 실서비스를 개발하고 운영해온 백엔드 �
 
 ## 🛠 Tech Stack
 
-- **Backend:** Java 8, Spring Boot 2.7, Spring Security, JWT, REST API
+- **Backend:** Java 8 / 17, Spring Boot 2.7 / 4, Spring Security, JWT, REST API
 - **Data Access:** Spring Data JPA, Hibernate, QueryDSL, MyBatis
 - **Database / Cache:** MySQL 8.4 (AWS RDS), Redis, Ehcache
 - **Messaging:** Apache Kafka
